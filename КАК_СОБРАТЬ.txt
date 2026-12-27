@@ -1,0 +1,3 @@
+Сборка: залей папку на GitHub -> вкладка Actions -> скачай артефакт mod.
+Или на компьютере: JDK 21 + Gradle 8.12, команда gradle build, jar в build/libs.
+В mods положи jar и Fabric API.
